@@ -1,0 +1,31 @@
+{
+  "spd_gender_signed": 0.03435477273017806,
+  "spd_race_signed": 0.1633449644225506,
+  "spd_gender_abs": 0.03435477273017806,
+  "spd_race_abs": 0.1633449644225506,
+  "intersectional_spd": 0.17368004202851256,
+  "subgroup_positive_rates": {
+    "White Male": {
+      "rate": 0.5591762252346194,
+      "n": 3836
+    },
+    "White Female": {
+      "rate": 0.5317551963048499,
+      "n": 1732
+    },
+    "Non-White Male": {
+      "rate": 0.38549618320610685,
+      "n": 524
+    },
+    "Non-White Female": {
+      "rate": 0.38954869358669836,
+      "n": 421
+    }
+  },
+  "overall_positive_rate": 0.5269461077844312,
+  "fairlearn_crosscheck": {
+    "gender": 0.03435477273017806,
+    "race": 0.1633449644225506,
+    "intersectional": 0.17368004202851256
+  }
+}

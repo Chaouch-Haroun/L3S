@@ -1,0 +1,5 @@
+metric,task1_single_attribute,task3_multi_attribute
+spd_gender,0.0344,0.0388
+spd_race,0.1633,0.0153
+spd_intersectional,0.1737,0.0520
+balanced_accuracy,0.7572,0.7540

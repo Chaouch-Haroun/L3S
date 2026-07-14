@@ -1,0 +1,12 @@
+# Working dependency set for Python 3.10+ (CPU-only), verified end-to-end.
+# The original repo pins (e.g. scikit-learn==0.24.2) do not build on 3.10.
+# gpytorch/botorch match the versions pinned by the original repository.
+torch>=1.12,<3
+numpy>=1.24,<2
+pandas>=1.5
+scikit-learn>=1.1
+matplotlib>=3.6
+gpytorch==1.10
+botorch==0.8.5
+fairlearn>=0.9
+psmpy==0.3.13

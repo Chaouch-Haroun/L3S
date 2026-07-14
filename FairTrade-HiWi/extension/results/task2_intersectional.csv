@@ -1,0 +1,9 @@
+metric,value
+SPD gender (Male - Female),0.0344
+SPD race (White - Non-White),0.1633
+Intersectional SPD (max - min subgroup),0.1737
+overall positive rate,0.5269
+positive rate White Male (n=3836),0.5592
+positive rate White Female (n=1732),0.5318
+positive rate Non-White Male (n=524),0.3855
+positive rate Non-White Female (n=421),0.3895

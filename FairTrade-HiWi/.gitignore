@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+extension/results/*_checkpoint.pt
+extension/results/data_cache_*.pt
